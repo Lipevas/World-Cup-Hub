@@ -1,0 +1,476 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #0a0a0a;
+  color: #f0f0f0;
+}
+ 
+/* ---- HEADER ---- */
+header {
+  background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+  border-bottom: 3px solid #f5c518;
+  padding: 20px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+ 
+header h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  color: #f5c518;
+  margin-bottom: 5px;
+}
+ 
+header p {
+  font-size: 0.9rem;
+  color: #aaa;
+  margin-bottom: 15px;
+}
+ 
+nav a {
+  color: #f0f0f0;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+ 
+nav a:hover {
+  color: #f5c518;
+}
+ 
+/* ---- HERO ---- */
+.hero {
+  background-image: url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=1400&q=80');
+  background-size: cover;
+  background-position: center;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+ 
+.hero-texto {
+  background-color: rgba(0, 0, 0, 0.65);
+  padding: 50px 40px;
+  border-radius: 12px;
+  border: 1px solid rgba(245, 197, 24, 0.3);
+  max-width: 700px;
+}
+ 
+.hero-texto h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 3rem;
+  color: #f5c518;
+  margin-bottom: 15px;
+}
+ 
+.hero-texto p {
+  font-size: 1.1rem;
+  color: #ddd;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+ 
+.botao {
+  background-color: #f5c518;
+  color: #0a0a0a;
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: background 0.3s, transform 0.2s;
+  display: inline-block;
+}
+ 
+.botao:hover {
+  background-color: #e6b800;
+  transform: scale(1.05);
+}
+ 
+/* ---- SEÇÃO DE NÚMEROS ---- */
+.numeros {
+  background-color: #111;
+  padding: 60px 20px;
+  text-align: center;
+}
+ 
+.numeros h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  color: #f5c518;
+  margin-bottom: 40px;
+}
+ 
+.numeros-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+ 
+.numero-card {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 10px;
+  padding: 30px 15px;
+  transition: border-color 0.3s;
+}
+ 
+.numero-card:hover {
+  border-color: #f5c518;
+}
+ 
+.numero {
+  display: block;
+  font-family: 'Oswald', sans-serif;
+  font-size: 3rem;
+  color: #f5c518;
+  margin-bottom: 8px;
+}
+ 
+.numero-card p {
+  font-size: 0.8rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+ 
+/* ---- SEÇÃO DOS CONTINENTES ---- */
+.continentes {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #0d0d0d;
+}
+ 
+.continentes h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 2rem;
+  color: #f5c518;
+  margin-bottom: 8px;
+}
+ 
+.subtitulo {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 40px;
+}
+ 
+/* Grade de cards */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+ 
+/* Card individual */
+.card {
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #333;
+  cursor: pointer;
+  transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+ 
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #f5c518;
+  box-shadow: 0 10px 30px rgba(245, 197, 24, 0.2);
+}
+ 
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+ 
+.card-info {
+  padding: 15px;
+  text-align: left;
+}
+ 
+.tag {
+  background-color: rgba(245, 197, 24, 0.15);
+  color: #f5c518;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 3px 8px;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+ 
+.card-info h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.2rem;
+  color: #fff;
+  margin-bottom: 5px;
+}
+ 
+.card-info p {
+  font-size: 0.78rem;
+  color: #888;
+  margin-bottom: 12px;
+}
+ 
+.card-info button {
+  background-color: #f5c518;
+  color: #0a0a0a;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+ 
+.card-info button:hover {
+  background-color: #e6b800;
+}
+ 
+/* ---- MODAL ---- */
+.modal-fundo {
+  display: none; 
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  z-index: 999;
+  justify-content: center;
+  align-items: center;
+}
+ 
+/* Quando o JS adicionar a classe "ativo", o modal aparece */
+.modal-fundo.ativo {
+  display: flex;
+}
+ 
+.modal-caixa {
+  background-color: #1a1a1a;
+  border: 1px solid #f5c518;
+  border-radius: 14px;
+  padding: 30px;
+  max-width: 600px;
+  width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+  position: relative;
+}
+ 
+.fechar {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #333;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+ 
+.fechar:hover {
+  background: #c0392b;
+}
+ 
+/* Conteúdo dentro do modal */
+#modal-conteudo h2 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.8rem;
+  color: #f5c518;
+  margin-bottom: 5px;
+}
+ 
+#modal-conteudo .pais-destaque {
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-bottom: 20px;
+}
+ 
+/* Cards de estatística dentro do modal */
+.modal-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+ 
+.modal-stat {
+  background-color: #111;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 14px 10px;
+  text-align: center;
+}
+ 
+.modal-stat strong {
+  display: block;
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.8rem;
+  color: #f5c518;
+}
+ 
+.modal-stat span {
+  font-size: 0.72rem;
+  color: #777;
+  text-transform: uppercase;
+}
+ 
+.modal-secao-titulo {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #f5c518;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 6px;
+}
+ 
+/* País mais vitorioso */
+.pais-box {
+  background-color: #111;
+  border-left: 3px solid #f5c518;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+ 
+.pais-box .bandeira {
+  font-size: 2.2rem;
+}
+ 
+.pais-box h3 {
+  font-family: 'Oswald', sans-serif;
+  font-size: 1.3rem;
+  color: #fff;
+}
+ 
+.pais-box p {
+  font-size: 0.8rem;
+  color: #888;
+}
+ 
+/* Lista de jogadores */
+.jogadores-lista {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+ 
+.jogadores-lista li {
+  background-color: #111;
+  border: 1px solid #2a2a2a;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+ 
+.jogadores-lista li:hover {
+  border-color: #444;
+}
+ 
+.jogadores-lista .icone {
+  font-size: 1.1rem;
+}
+ 
+.jogadores-lista .nome {
+  color: #ddd;
+  font-weight: 700;
+  font-size: 0.82rem;
+}
+ 
+.jogadores-lista .detalhe {
+  color: #666;
+  font-size: 0.72rem;
+}
+ 
+/* Texto histórico */
+.historia-texto {
+  font-size: 0.88rem;
+  color: #999;
+  line-height: 1.7;
+  border-left: 3px solid #333;
+  padding-left: 12px;
+}
+ 
+/* ---- RODAPÉ ---- */
+footer {
+  background-color: #111;
+  border-top: 2px solid #f5c518;
+  text-align: center;
+  padding: 30px 20px;
+  color: #666;
+  font-size: 0.85rem;
+  line-height: 1.8;
+}
+ 
+/* ---- RESPONSIVO ---- */
+@media (max-width: 1000px) {
+  .cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+ 
+@media (max-width: 650px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+ 
+  .numeros-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+ 
+  .hero-texto h2 {
+    font-size: 2rem;
+  }
+ 
+  .modal-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+ 
+  .jogadores-lista {
+    grid-template-columns: 1fr;
+  }
+}
+ 
+@media (max-width: 400px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+ 

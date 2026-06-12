@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Cup Continents</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+ 
+  <!-- CABEÇALHO -->
+  <header>
+    <div class="header-conteudo">
+      <h1>⚽ World Cup Continents</h1>
+      <p>Os continentes que marcaram a história da Copa do Mundo</p>
+      <nav>
+        <a href="/index.html">Início</a>
+        <a href="#numeros">Números</a>
+        <a href="#continentes">Continentes</a>
+      </nav>
+    </div>
+  </header>
+ 
+  <!-- SEÇÃO INICIAL (HERO) -->
+  <section id="inicio" class="hero">
+    <div class="hero-texto">
+      <h2>A GLÓRIA DO MUNDO EM CAMPO</h2>
+      <p>Cada continente tem sua história, seus heróis e suas conquistas no maior torneio do planeta.</p>
+      <a href="#continentes" class="botao">Explorar Continentes ➜</a>
+    </div>
+  </section>
+ 
+  <!-- SEÇÃO DE NÚMEROS -->
+  <section id="numeros" class="numeros">
+    <h2>A Copa em Números</h2>
+    <div class="numeros-grid">
+      <div class="numero-card">
+        <span class="numero" id="n1">0</span>
+        <p>Edições da Copa</p>
+      </div>
+      <div class="numero-card">
+        <span class="numero" id="n2">0</span>
+        <p>Gols Marcados</p>
+      </div>
+      <div class="numero-card">
+        <span class="numero" id="n3">0</span>
+        <p>Países Campeões</p>
+      </div>
+      <div class="numero-card">
+        <span class="numero" id="n4">0</span>
+        <p>Continentes</p>
+      </div>
+    </div>
+  </section>
+ 
+  <!-- SEÇÃO DOS CONTINENTES -->
+  <section id="continentes" class="continentes">
+    <h2>Os Continentes da Copa</h2>
+    <p class="subtitulo">Clique em um card para saber mais</p>
+ 
+    <div class="cards-grid">
+ 
+      <!-- Card América do Sul -->
+      <div class="card" onclick="abrirModal('sul')">
+        <img src="images/messi.png" alt="Messi">
+        <div class="card-info">
+          <span class="tag">América do Sul</span>
+          <h3>Lionel Messi</h3>
+          <p>Argentina · 8× Bola de Ouro</p>
+          <button>Ver História</button>
+        </div>
+      </div>
+ 
+      <!-- Card Europa -->
+      <div class="card" onclick="abrirModal('europa')">
+        <img src="images/ronaldo.png" alt="Cristiano Ronaldo">
+        <div class="card-info">
+          <span class="tag">Europa</span>
+          <h3>Cristiano Ronaldo</h3>
+          <p>Portugal · 5× Bola de Ouro</p>
+          <button>Ver História</button>
+        </div>
+      </div>
+ 
+      <!-- Card África -->
+      <div class="card" onclick="abrirModal('africa')">
+        <img src="images/salah.png" alt="Salah">
+        <div class="card-info">
+          <span class="tag">África</span>
+          <h3>Mohamed Salah</h3>
+          <p>Egito · Rei dos Gols</p>
+          <button>Ver História</button>
+        </div>
+      </div>
+ 
+      <!-- Card Ásia -->
+      <div class="card" onclick="abrirModal('asia')">
+        <img src="images/son.png" alt="Son Heung-min">
+        <div class="card-info">
+          <span class="tag">Ásia</span>
+          <h3>Son Heung-min</h3>
+          <p>Coreia do Sul · Artilheiro EPL</p>
+          <button>Ver História</button>
+        </div>
+      </div>
+ 
+      <!-- Card América do Norte -->
+      <div class="card" onclick="abrirModal('norte')">
+        <img src="images/davies.webp" alt="Alphonso Davies">
+        <div class="card-info">
+          <span class="tag">América do Norte</span>
+          <h3>Alphonso Davies</h3>
+          <p>Canadá · Nova geração</p>
+          <button>Ver História</button>
+        </div>
+      </div>
+ 
+    </div>
+  </section>
+ 
+  <!-- MODAL (janela que abre ao clicar no card) -->
+  <div id="modal" class="modal-fundo" onclick="fecharModal(event)">
+    <div class="modal-caixa">
+      <button class="fechar" onclick="fecharModal()">✕</button>
+      <div id="modal-conteudo"></div>
+    </div>
+  </div>
+ 
+  <!-- RODAPÉ -->
+  <footer>
+    <p>⚽ World Cup Continents</p>
+    <p>Projeto Escolar — Curso Técnico em Informática · 2025</p>
+  </footer>
+ 
+  <script src="script.js"></script>
+</body>
+</html>

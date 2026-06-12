@@ -1,0 +1,380 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=Barlow:wght@400;500&display=swap');
+ 
+
+header,
+footer{
+
+    width:100%;
+}
+
+/* -------- HEADER -------- */
+header{
+
+    background:
+    linear-gradient(
+        135deg,
+        #0b3d2e,
+        #14532d,
+        #1f6b3a
+    );
+
+    border-bottom:3px solid #ffb703;
+
+    padding:20px;
+
+    text-align:center;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:100;
+
+    box-shadow:0 4px 15px rgba(0,0,0,.35);
+}
+
+.headerJogo h1{
+
+    font-family:'Oswald',sans-serif;
+
+    font-size:2rem;
+
+    color:#ffb703;
+
+    margin-bottom:8px;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+}
+
+nav{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-top:0;
+
+    position:static;
+
+    transform:none;
+}
+
+nav a{
+
+    color:#ffffff;
+
+    text-decoration:none;
+
+    font-weight:700;
+
+    font-size:.85rem;
+
+    text-transform:uppercase;
+
+    letter-spacing:1px;
+
+    transition:.3s;
+}
+
+nav a:hover{
+
+    color:#d62828;
+}
+
+/* ── BODY (fundo da página) ── */
+body{
+
+    margin:0;
+
+    min-height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    font-family:'Barlow',sans-serif;
+
+    color:#fff;
+
+    background:linear-gradient(
+        180deg,
+        #064e3b 0%,
+        #0f5132 40%,
+        #5c3d05 100%
+    );
+}
+ 
+/* Esconde o ícone de imagem quebrada quando o quadrado estiver vazio */
+.casa img[src=""] {
+  display: none;
+}
+ 
+/* ── TABULEIRO DO JOGO ── */
+#jogo {
+  background: rgba(6, 78, 59, 0.4); 
+  backdrop-filter: blur(18px);       
+  border: 1px solid rgba(255, 183, 3, 0.4); 
+  border-radius: 20px;
+  padding: 15px;
+  margin: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  animation: subirCard 0.7s ease both; 
+ 
+  display: grid;
+  grid-template-rows: repeat(3, 110px);
+  gap: 10px;
+}
+ 
+/* Cada linha do tabuleiro */
+.linha {
+  display: grid;
+  grid-template-columns: repeat(3, 110px);
+  gap: 10px;
+}
+ 
+/* Estilo de cada quadrado (casa) */
+.casa {
+  background: rgba(255, 255, 255, 0.05); 
+  border: 2px solid rgba(255, 183, 3, 0.3); 
+  border-radius: 12px;
+  width: 110px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+ 
+.casa:hover {
+  background: rgba(255, 255, 255, 0.15); 
+  border-color: #ffb703;                
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(255, 183, 3, 0.4);
+}
+ 
+/* Ajusta o tamanho das imagens do X e da Bola dentro das casas */
+.casa img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  animation: subirCard 0.3s ease both; 
+}
+ 
+/* Animação: o tabuleiro e elementos sobem e aparecem */
+@keyframes subirCard {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+ 
+/* ── PAINEL DE RESULTADO E PLACAR ── */
+#resultado {
+  background: rgba(6, 78, 59, 0.4); 
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 183, 3, 0.4);
+  border-radius: 20px;
+  padding: 24px 40px;
+  margin: 16px;
+  max-width: 370px;
+  width: 100%;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  box-sizing: border-box;
+}
+ 
+/* Texto do status principal (RESULTADO: / Vencedor) */
+#resposta {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 2.2rem;
+  letter-spacing: 0.06em;
+  margin: 0 0 10px 0;
+  text-transform: uppercase;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+}
+ 
+/* Linhas do Placar (Pontos X, O e Velha) */
+#resultado p:not(#resposta) {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.95);
+  line-height: 1.5;
+  margin: 6px 0;
+  padding: 6px 16px;
+  border-radius: 8px;
+  border-left: 4px solid #ffb703; 
+  background: rgba(255, 255, 255, 0.05);
+  text-align: left;
+  transition: background 0.3s, border-color 0.3s;
+}
+ 
+#resultado p:not(#resposta):hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-left-color: #d62828; 
+}
+ 
+/* Cores customizadas para destacar as pontuações */
+#xis { color: #de2c2c !important; }  
+#bola { color: #ffb703 !important; } 
+ 
+/* ── BOTÃO NOVO JOGO ── */
+#btnNovo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.1rem;
+  letter-spacing: 0.15em;
+  color: #ffffff;
+  background: linear-gradient(135deg, #d62828, #f77f00);
+  border: none;
+  border-radius: 12px;
+  padding: 12px 0;
+  width: 100%;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden; 
+  text-transform: uppercase;
+  box-shadow: 0 4px 20px rgba(214, 40, 40, 0.35);
+  margin-top: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+ 
+/* Efeito de brilho que desliza no hover (shimmer) */
+#btnNovo::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -75%;
+  width: 50%;
+  height: 200%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: skewX(-20deg);
+  transition: left 0.5s ease;
+}
+ 
+#btnNovo:hover::before {
+  left: 130%; 
+}
+ 
+#btnNovo:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 6px 25px rgba(214, 40, 40, 0.55);
+}
+ 
+#btnNovo:active {
+  transform: scale(0.98);
+}
+
+/* -------- FOOTER -------- */
+
+footer{
+
+    background:
+    linear-gradient(
+        135deg,
+        #0b3d2e,
+        #14532d,
+        #1f6b3a
+    );
+
+    border-top:3px solid #ffb703;
+
+    text-align:center;
+
+    padding:30px 20px;
+
+    margin-top:50px;
+
+    color:#f2f2f2;
+
+    line-height:1.8;
+
+    font-size:.85rem;
+
+    box-shadow:0 -4px 15px rgba(0,0,0,.25);
+}
+
+footer p{
+
+    margin:5px 0;
+}
+
+@media (max-width: 480px) {
+  #jogo {
+    grid-template-rows: repeat(3, 90px);
+    gap: 8px;
+  }
+  .linha {
+    grid-template-columns: repeat(3, 90px);
+    gap: 8px;
+  }
+  .casa {
+    width: 90px;
+    height: 90px;
+    border-radius: 8px;
+  }
+  .casa img {
+    width: 65px;
+    height: 65px;
+  }
+  #resultado {
+    padding: 16px 20px;
+  }
+  #resposta {
+    font-size: 1.8rem;
+  }
+}
+
+/*TABLETS E TELAS MÉDIAS (Telas até 768px)*/
+@media (max-width: 768px) {
+    header {
+        padding: 15px 20px;
+    }
+
+    .header-conteudo {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    body {
+        justify-content: flex-start;
+        padding-top: 20px;
+        min-height: auto;
+    }
+}
+
+/* 3. 📱 CELULARES PEQUENOS*/
+@media (max-width: 360px) {
+    #jogo {
+        grid-template-rows: repeat(3, 80px);
+        gap: 6px;
+        padding: 10px;
+    }
+    .linha {
+        grid-template-columns: repeat(3, 80px);
+        gap: 6px;
+    }
+    .casa {
+        width: 80px;
+        height: 80px;
+    }
+    .casa img {
+        width: 55px;
+        height: 55px;
+    }
+    #resultado {
+        padding: 12px 15px;
+        max-width: 290px;
+    }
+    #resposta {
+        font-size: 1.5rem;
+    }
+}

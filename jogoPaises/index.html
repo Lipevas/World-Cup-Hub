@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rumo ao Hexa</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <header class="headerJogo">
+
+        <h1>🏆 Rumo ao Hexa</h1>
+
+        <nav>
+            <a href="/index.html">Início</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <div class="container">
+
+            <h1>🏆 Rumo ao Hexa ⚽</h1>
+
+            <!-- Tela Inicial -->
+            <div id="inicio">
+
+                <img
+                    src="img/tecnico.png"
+                    class="imagemInicial"
+                    alt="Técnico da Seleção Brasileira"
+                    height="200px"
+                    border-radius="5px"
+                >
+
+                <input 
+                    type="text"
+                    id="nomeTecnico"
+                    placeholder="Digite seu nome"
+                >
+
+                <div class="botao">
+                    <button onclick="iniciarJogo()">
+                        Assumir comando
+                    </button>
+                </div>
+
+            </div>
+
+            <!-- Tela do Jogo -->
+            <div id="jogo" style="display: none;">
+
+                <h3 id="faseAtual"></h3>
+
+                <h2 id="placarVisual">
+                    Brasil
+                </h2>
+
+                <p id="pontuacao">
+                    Pontos: 0
+                </p>
+
+                <h3 id="timer">
+                    ⏳ 10
+                </h3>
+
+                <div class="barra">
+                    <div id="progresso"></div>
+                </div>
+
+                <img
+                    id="imagemPartida"
+                    src=""
+                    alt="Imagem da Partida"
+                >
+
+                <p id="narrador"></p>
+
+                <h2 id="pergunta"></h2>
+
+                <p id="resultadoJogada"></p>
+
+                <div id="opcoes">
+
+                    <button id="btn1"></button>
+
+                    <button id="btn2"></button>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+
+        <p>🏆 Rumo ao Hexa • Inspirado na história das Copas disputadas na Europa</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
